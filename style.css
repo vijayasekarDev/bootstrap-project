@@ -1,0 +1,126 @@
+.parent-container{
+
+}
+.header{
+    display: flex;
+    color: white;
+    background-color: black;
+}
+.logo{
+    width: 50%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: large;
+
+}
+.main-menu{
+}
+.row{
+    display: flex;
+    gap: 10px;
+    list-style-type: none;
+}
+.img{
+    width: 100%;
+    height: 330px;
+}
+.parent-body{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.body{
+    width: 80%;
+}
+.body1{
+    display: flex;
+}
+.box1,.box2,.box3{
+    border: 1px solid black;
+    border-radius: 5px;
+    margin-right: 15px;
+}
+.box1-header,.box2-header,.box3-header{
+    background-color: #F7F7F7;
+    border-bottom: 1px solid black;
+    padding: 10px 0px 10px 15px;
+    font-weight: bold;
+    font-size: 22px;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+}
+.box1-content,.box2-content,.box3-content{
+    padding: 10px 10px 10px 15px;
+    border-bottom: 1px solid black;
+}
+.box1-footer,.box2-footer,.box3-footer{
+    padding:10px 0px 10px 15px ;
+    background-color: #F7F7F7;
+
+}
+.button1,.button2,.button3{
+    padding: 10px 8px 10px 8px;
+    color: white;
+    background-color: #177FF7;
+    border: 1px #F7F7F7;
+    border-radius: 5px;
+}
+.body2{
+    display: flex;
+}
+.box4,.box5,.box6{
+    border: 1px solid black;
+    border-radius: 5px;
+    margin-right:  15px;
+    margin-bottom: 20px;
+
+}
+.img1,.img2,.img3{
+    width: 340px;
+}
+.ProjectOne,.projectTwo,.ProjectThree{
+    color: #177FF7;
+    font-weight: bold;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    font-size: 20px;
+    padding: 10px 0px 10px 10px;
+}
+.box4-content,.box5-content,.box6-content{
+    padding:5px 0px 20px 10px ;
+}
+.body3{
+    display: flex;
+    margin-bottom: 20px;
+}
+.firstline{
+    font-weight: bold;
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+
+}
+.body3-img{
+    height: 300px;
+}
+.bottom-line{
+    display: flex;
+    margin-bottom: 25px;
+}
+.bottom-content{
+    margin-right: 15px;
+}
+.bottom-button{
+    color: white;
+    background-color: #868E94;
+    padding: 10px 100px 10px 100px;
+    border: 1px solid white;
+    border-radius: 5px;
+    font-size: large;
+}
+.foter{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    color: white;
+    background-color: black;
+    height: 100px;
+    
+}
